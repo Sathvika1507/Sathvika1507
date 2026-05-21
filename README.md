@@ -32,13 +32,15 @@ I am an **Electronics and Communication Engineering (ECE)** student specializing
 
 ---
 
-## 📈 GitHub Metrics
+## 🎯 Core Engineering Focus Areas
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sathvika1507&show_icons=true&theme=radical&hide_border=true&count_private=true&cache_seconds=1800" height="150" alt="Sathvika's GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathvika1507&layout=compact&theme=radical&hide_border=true&cache_seconds=1800" height="150" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/VLSI--Design-Simulations%20%26%20Layout-orange?style=flat-square" height="28"/>
+  <img src="https://img.shields.io/badge/RTL--Design-Verilog%20%2F%20SystemVerilog-blue?style=flat-square" height="28"/>
+  <img src="https://img.shields.io/badge/Embedded--Systems-C%20%2F%20C%2B%2B-green?style=flat-square" height="28"/>
+  <img src="https://img.shields.io/badge/Digital--Logic-Analysis%20%26%20Verification-red?style=flat-square" height="28"/>
 </p>
----
+
 
 ## 📬 Connect With Me
 
