@@ -35,10 +35,9 @@ I am an **Electronics and Communication Engineering (ECE)** student specializing
 ## 📈 GitHub Metrics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sathvika1507&show_icons=true&theme=radical&hide_border=true&count_private=true" height="150" alt="Sathvika's GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathvika1507&layout=compact&theme=radical&hide_border=true" height="150" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sathvika1507&show_icons=true&theme=radical&hide_border=true&count_private=true&cache_seconds=1800" height="150" alt="Sathvika's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathvika1507&layout=compact&theme=radical&hide_border=true&cache_seconds=1800" height="150" alt="Top Languages"/>
 </p>
-
 ---
 
 ## 📬 Connect With Me
