@@ -1,34 +1,53 @@
-# Hi there, I'm Sathvika! 👋
+# Hi there, I'm Sathvika Bogam! 👋
 
-Final Year Electronics & Communication Engineering Student
+<p align="left">
+  <img src="https://img.shields.io/badge/Status-Final%20Year%20ECE-blue?style=for-the-badge" alt="Status"/>
+  <img src="https://img.shields.io/badge/Focus-VLSI%20%26%20Embedded%20Systems-purple?style=for-the-badge" alt="Focus"/>
+</p>
 
-I am a core electronics student focused on Embedded systems, VLSI architectures, and circuit simulation. I use GitHub to document my engineering projects, track my hardware code implementations, and collaborate with teams in technical hackathons and open-source spaces.
+I am an **Electronics and Communication Engineering (ECE)** student specializing in **VLSI Design**, **Embedded Systems**, and **Digital RTL Design**. I use GitHub to showcase my hardware architecture models, circuit simulations, and controller implementations.
 
 ---
 
 ## 🛠️ Technical Skillset
 
-| Category | Tools & Skills |
+| Category | Tools & Technologies |
 | :--- | :--- |
-| **Hardware Description Languages** | Verilog HDL |
-| **VLSI & Circuit Simulation**     | Xilinx Vivado, Microwind, DSCH |
-| **Version Control & Collaboration**| Git, GitHub, Collaborative Team Workflows |
+| **Hardware Languages** | Verilog, SystemVerilog, C / C++ |
+| **VLSI & EDA Tools** | Xilinx Vivado, Microwind, DSCH |
+| **Embedded & Core** | Microcontroller Architectures, Digital Logic Design, Circuit Simulation |
+| **Version Control** | Git, GitHub |
 
 ---
 
-## 🌟 Engineering Highlights & Projects
+## 🔌 Featured Engineering Projects
 
-### 🔌 Hardware Engineering & Simulation
-* **8-Bit Barrel Shifter:** Designed, simulated, and documented a digital hardware shifter component using Verilog HDL.
-* **CMOS Circuit Design:** Engineered and analyzed CMOS NAND gate layouts, troubleshooting transistor connections and testing output signals.
+### 📡 Digital Systems & RTL Verification
+* **[1x3-router-rtl](https://github.com/Sathvika1507/1x3-router-rtl)** Implemented a 1x3 network router structure using **SystemVerilog** to handle data packet routing and structural verification logic.
 
-### 👥 Teamwork & Open-Source Collaboration
-* **Smart India Hackathon (SIH 2025):** Collaborated in a fast-paced team environment to build a data platform project for marine biodiversity, handling technical presentation and team coordination.
-* **Open Source Contributor (GSSoC '25):** Participated in open-source contribution spaces to master version control, Git branching, and codebase collaboration.
+### 🎛️ Processor & Hardware Architectures
+* **[Mini_RISC_CPU](https://github.com/Sathvika1507/Mini_RISC_CPU)** Designed a miniature Reduced Instruction Set Computer (RISC) CPU architecture modeled in **Verilog**, focusing on internal data paths and control execution loops.
+  
+* **[ALU_PROJECT](https://github.com/Sathvika1507/ALU_PROJECT)** Developed an Arithmetic Logic Unit module using **Verilog** to execute foundational arithmetic logic arrays in computational systems.
+
+---
+
+## 📈 GitHub Metrics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sathvika1507&show_icons=true&theme=radical&hide_border=true&count_private=true" height="150" alt="Sathvika's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathvika1507&layout=compact&theme=radical&hide_border=true" height="150" alt="Top Languages"/>
+</p>
 
 ---
 
 ## 📬 Connect With Me
 
-* 💼 [LinkedIn](YOUR_LINKEDIN_URL_HERE)
-* 📧 [Email](mailto:your.email@example.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/sathvika-bogam-5428ba309" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:bogamsathvika@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
